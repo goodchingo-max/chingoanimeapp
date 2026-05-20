@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-white font-futuristic overflow-x-hidden;
+    background-color: #050505;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-anime tracking-wider uppercase;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-glass backdrop-blur-md border border-glass-border;
+  }
+
+  .neon-border-purple {
+    @apply border border-neon-purple shadow-neon-purple;
+  }
+
+  .neon-border-blue {
+    @apply border border-neon-blue shadow-neon-blue;
+  }
+
+  .neon-text-purple {
+    @apply text-neon-purple drop-shadow-[0_0_8px_rgba(157,78,221,0.8)];
+  }
+
+  .neon-text-blue {
+    @apply text-neon-blue drop-shadow-[0_0_8px_rgba(0,212,255,0.8)];
+  }
+
+  .neon-text-crimson {
+    @apply text-neon-crimson drop-shadow-[0_0_8px_rgba(255,0,60,0.8)];
+  }
+
+  .cinematic-gradient {
+    background: linear-gradient(to bottom, transparent, rgba(5, 5, 5, 0.8) 70%, #050505);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-background;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-neon-purple/30 rounded-full hover:bg-neon-purple/50 transition-colors;
+}
+
+/* Swiper overrides */
+.swiper-pagination-bullet {
+  @apply bg-white/30 !important;
+}
+
+.swiper-pagination-bullet-active {
+  @apply bg-neon-purple !important;
+  box-shadow: 0 0 10px #9d4edd;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
